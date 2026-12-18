@@ -156,11 +156,25 @@
     });
   }
 
+  function inPageHash(href) {
+    if (!href) return '';
+    var hashIndex = href.indexOf('#');
+    if (hashIndex === -1) return '';
+    var hash = href.slice(hashIndex);
+    var path = href.slice(0, hashIndex);
+    if (hash.length < 2) return '';
+    if (path === '' || path === '/' || path === 'index.html' || path === '/index.html') {
+      return hash;
+    }
+    return '';
+  }
+
   function onNavLinkClick(e) {
     var link = e.currentTarget;
     var href = link.getAttribute('href') || '';
+    var hash = inPageHash(href);
 
-    if (href.charAt(0) !== '#') {
+    if (!hash || !isHomePage()) {
       close();
       return;
     }
@@ -169,9 +183,9 @@
     close();
 
     requestAnimationFrame(function () {
-      scrollToHash(href);
+      scrollToHash(hash);
       if (history && history.pushState) {
-        history.pushState(null, '', href);
+        history.pushState(null, '', hash);
       }
     });
   }
@@ -290,7 +304,7 @@
     for (var i = 0; i < links.length; i++) {
       var href = links[i].getAttribute('href') || '';
       if (href.charAt(0) === '#') {
-        links[i].setAttribute('href', 'index.html' + href);
+        links[i].setAttribute('href', '/' + href);
       }
     }
   }

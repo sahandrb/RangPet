@@ -2,10 +2,23 @@
 $ErrorActionPreference = "Stop"
 Set-Location $PSScriptRoot
 
-$header = Get-Content -Raw -Encoding UTF8 "header.html"
-$about = Get-Content -Raw -Encoding UTF8 "about.html"
-$product = Get-Content -Raw -Encoding UTF8 "product.html"
-$footer = Get-Content -Raw -Encoding UTF8 "footer.html"
+function Read-Partial([string]$Name) {
+  $raw = Get-Content -Raw -Encoding UTF8 (Join-Path $PSScriptRoot $Name)
+  $startMark = "<!-- partial:start -->"
+  $endMark = "<!-- partial:end -->"
+  $start = $raw.IndexOf($startMark)
+  $end = $raw.IndexOf($endMark)
+  if ($start -ge 0 -and $end -gt $start) {
+    $start += $startMark.Length
+    return $raw.Substring($start, $end - $start).Trim()
+  }
+  return $raw
+}
+
+$header = Read-Partial "header.html"
+$about = Read-Partial "about.html"
+$product = Read-Partial "product.html"
+$footer = Read-Partial "footer.html"
 
 $templateHead = @'
 <!DOCTYPE html>
@@ -14,20 +27,20 @@ $templateHead = @'
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="preload" as="image" href="productnum1.webp" fetchpriority="high">
-  <title>خرید رنگ موی سگ و گربه Brooklyn | گیاهی و ایمن</title>
-  <meta name="description" content="خرید رنگ موی سگ و گربه Brooklyn؛ گیاهی، بدون آمونیاک و Food-Grade. مناسب گرومینگ و خانه، با آموزش استفاده، نمونه کار و خرید امن از فروشگاه رسمی.">
+  <title>خرید رنگ موی سگ و گربه بروکلین | رنگ موی گیاهی و ایمن حیوانات</title>
+  <meta name="description" content="خرید رنگ موی سگ و گربه بروکلین؛ رنگ موی گیاهی و ایمن حیوانات، بدون آمونیاک و با پیگمنت Food-Grade. آموزش، نمونه کار و قیمت روز از فروشگاه رسمی.">
   <meta name="robots" content="index,follow">
   <link rel="canonical" href="https://www.brooklynpetcolor.ir/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="fa_IR">
   <meta property="og:site_name" content="Brooklyn Pet Dye">
-  <meta property="og:title" content="خرید رنگ موی سگ و گربه Brooklyn | گیاهی و ایمن">
-  <meta property="og:description" content="رنگ موی گیاهی و ایمن مخصوص سگ و گربه Brooklyn. بدون آمونیاک، مناسب سالن گرومینگ و استفاده خانگی.">
+  <meta property="og:title" content="خرید رنگ موی سگ و گربه بروکلین | رنگ موی گیاهی و ایمن حیوانات">
+  <meta property="og:description" content="رنگ موی گیاهی و ایمن حیوانات بروکلین برای سگ و گربه. بدون آمونیاک، مناسب سالن گرومینگ و استفاده خانگی.">
   <meta property="og:url" content="https://www.brooklynpetcolor.ir/">
   <meta property="og:image" content="https://www.brooklynpetcolor.ir/productnum1.png">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="خرید رنگ موی سگ و گربه Brooklyn | گیاهی و ایمن">
-  <meta name="twitter:description" content="رنگ موی گیاهی و ایمن مخصوص سگ و گربه Brooklyn. بدون آمونیاک، مناسب سالن گرومینگ و استفاده خانگی.">
+  <meta name="twitter:title" content="خرید رنگ موی سگ و گربه بروکلین | رنگ موی گیاهی و ایمن حیوانات">
+  <meta name="twitter:description" content="رنگ موی گیاهی و ایمن حیوانات بروکلین برای سگ و گربه. بدون آمونیاک، مناسب سالن گرومینگ و استفاده خانگی.">
   <meta name="twitter:image" content="https://www.brooklynpetcolor.ir/productnum1.png">
   <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
@@ -51,7 +64,7 @@ $templateHead = @'
         "url": "https://www.brooklynpetcolor.ir/",
         "logo": "https://www.brooklynpetcolor.ir/BrooklynIcon.png",
         "email": "info@rangpet.com",
-        "telephone": "+989928292995"
+        "telephone": "+989384958682"
       },
       {
         "@type": "WebSite",
@@ -72,8 +85,8 @@ $templateHead = @'
           "@type": "Offer",
           "url": "https://www.brooklynpetcolor.ir/",
           "priceCurrency": "IRR",
-          "price": "1650000",
-          "priceValidUntil": "2026-12-31",
+          "price": "16500000",
+          "priceValidUntil": "2027-12-31",
           "availability": "https://schema.org/InStock",
           "seller": { "@id": "https://www.brooklynpetcolor.ir/#organization" }
         }
