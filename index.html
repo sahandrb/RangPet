@@ -72,6 +72,11 @@
   }
   </script>
   <style>
+    img {
+      max-width: 100%;
+      height: auto;
+      object-fit: contain;
+    }
     #about, #product, #footer { scroll-margin-top: 96px; }
   </style>
 </head>
@@ -80,7 +85,7 @@
   <div class="header-inner">
     <a href="/" class="home-return" data-home-link aria-label="بازگشت به صفحه اصلی">
       <span class="home-return__icon-wrap" aria-hidden="true">
-        <img src="brooklyn-icon.webp" alt="" class="home-return__icon" width="28" height="28" decoding="async">
+        <img src="brooklyn-icon.webp" alt="" class="home-return__icon" width="192" height="169" decoding="async">
       </span>
       <span class="home-return__label">خانه</span>
     </a>
@@ -1697,8 +1702,11 @@ p {
 
 .product-card img {
   width: 100%;
+  max-width: 100%;
+  height: auto;
   aspect-ratio: 1 / 1;
   object-fit: cover;
+  object-position: center;
   display: block;
 }
 
@@ -2443,7 +2451,11 @@ p {
 }
 
 .footer-logo {
-  height: 50px;
+  height: auto;
+  max-height: 50px;
+  width: auto;
+  max-width: 100%;
+  object-fit: contain;
   border-radius: 8px;
 }
 

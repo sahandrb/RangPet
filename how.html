@@ -30,6 +30,13 @@
   margin: 0;
   padding: 0;
 }
+
+img {
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
 body {
   font-family: 'Yekan Bakh', sans-serif;
   background: #f5f5f5;
@@ -83,7 +90,10 @@ body {
 .article-section img.article-img {
   display: block;
   margin: 0 auto 18px auto;
+  width: 100%;
   max-width: 100%;
+  height: auto;
+  object-fit: contain;
   border-radius: 16px;
   box-shadow: 0 6px 18px rgba(0,0,0,0.15);
   border: 2px solid rgba(255,255,255,0.8);
@@ -384,7 +394,7 @@ body.dark-mode {
   <div class="header-inner">
     <a href="/" class="home-return" data-home-link aria-label="بازگشت به صفحه اصلی">
       <span class="home-return__icon-wrap" aria-hidden="true">
-        <img src="brooklyn-icon.webp" alt="" class="home-return__icon" width="28" height="28" decoding="async">
+        <img src="brooklyn-icon.webp" alt="" class="home-return__icon" width="192" height="169" decoding="async">
       </span>
       <span class="home-return__label">خانه</span>
     </a>
