@@ -95,6 +95,11 @@ $templateHead = @'
   }
   </script>
   <style>
+    img {
+      max-width: 100%;
+      height: auto;
+      object-fit: contain;
+    }
     #about, #product, #footer { scroll-margin-top: 96px; }
   </style>
 </head>
