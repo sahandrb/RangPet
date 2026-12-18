@@ -14,8 +14,8 @@
     "@type": "Offer",
     "url": "https://www.brooklynpetcolor.ir/",
     "priceCurrency": "IRR",
-    "price": "1650000",
-    "priceValidUntil": "2026-12-31",
+    "price": "16500000",
+    "priceValidUntil": "2027-12-31",
     "availability": "https://schema.org/InStock",
     "seller": {
       "@type": "Organization",

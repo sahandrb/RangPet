@@ -3,24 +3,26 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>نمونه کار رنگ موی حیوانات Brooklyn | گالری</title>
-  <meta name="description" content="گالری نمونه کار رنگ موی سگ و گربه با Brooklyn: آبی، صورتی، بنفش و ترکیب‌های فانتزی حرفه‌ای برای گرومینگ.">
+  <title>نمونه کار رنگ موی سگ و گربه بروکلین | گالری رنگ فانتزی</title>
+  <meta name="description" content="گالری نمونه کار رنگ موی سگ و گربه بروکلین: صورتی، آبی، بنفش و ترکیب چندرنگ روی پوشش روشن، با توضیح هر عکس.">
   <meta name="robots" content="index,follow">
   <link rel="canonical" href="https://www.brooklynpetcolor.ir/view">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="fa_IR">
   <meta property="og:site_name" content="Brooklyn Pet Dye">
-  <meta property="og:title" content="نمونه کار رنگ موی حیوانات Brooklyn | گالری">
-  <meta property="og:description" content="نمونه‌های واقعی رنگ‌آمیزی سگ و گربه با محصولات Brooklyn.">
+  <meta property="og:title" content="نمونه کار رنگ موی سگ و گربه بروکلین | گالری رنگ فانتزی">
+  <meta property="og:description" content="نمونه‌های واقعی رنگ‌آمیزی سگ و گربه با رنگ موی بروکلین.">
   <meta property="og:url" content="https://www.brooklynpetcolor.ir/view">
   <meta property="og:image" content="https://www.brooklynpetcolor.ir/11717.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="نمونه کار رنگ موی حیوانات Brooklyn">
-  <meta name="twitter:description" content="نمونه‌های واقعی رنگ‌آمیزی سگ و گربه با محصولات Brooklyn.">
+  <meta name="twitter:title" content="نمونه کار رنگ موی سگ و گربه بروکلین">
+  <meta name="twitter:description" content="نمونه‌های واقعی رنگ‌آمیزی سگ و گربه با رنگ موی بروکلین.">
   <meta name="twitter:image" content="https://www.brooklynpetcolor.ir/11717.jpg">
-  <link rel="icon" type="image/png" href="BrooklynIcon.png">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-GHZB36CMJ7"></script>
-  <script src="analytics.js"></script>
+  <script src="analytics.js" defer></script>
   <style>
     /* ===== پایه ===== */
     body {
@@ -211,11 +213,712 @@
 </style>
 </head>
 <body>
-  <div id="header-mount"></div>
+  <header class="header" id="siteHeader">
+  <div class="header-inner">
+    <a href="/" class="home-return" data-home-link aria-label="بازگشت به صفحه اصلی">
+      <span class="home-return__icon-wrap" aria-hidden="true">
+        <img src="brooklyn-icon.webp" alt="" class="home-return__icon" width="28" height="28" decoding="async">
+      </span>
+      <span class="home-return__label">خانه</span>
+    </a>
+
+    <nav class="desktop-nav" aria-label="ناوبری اصلی">
+      <a href="/#about" class="desktop-nav__link" data-nav-link>درباره Brooklyn</a>
+      <a href="/#product" class="desktop-nav__link" data-nav-link>محصولات</a>
+      <a href="/faq" class="desktop-nav__link">سؤالات متداول</a>
+      <a href="/how" class="desktop-nav__link">راهنمای استفاده</a>
+      <a href="/#footer" class="desktop-nav__link" data-nav-link>تماس با ما</a>
+    </nav>
+
+    <div class="brand-center">
+      <a href="/" class="brand-title" data-home-link aria-label="Brooklyn — صفحه اصلی">Brooklyn</a>
+    </div>
+
+    <button
+      type="button"
+      class="menu-toggle"
+      id="menuToggle"
+      aria-label="باز کردن منو"
+      aria-expanded="false"
+      aria-controls="mobileNav"
+    >
+      <span class="menu-toggle__box" aria-hidden="true">
+        <span class="menu-toggle__bar"></span>
+        <span class="menu-toggle__bar"></span>
+        <span class="menu-toggle__bar"></span>
+      </span>
+    </button>
+  </div>
+</header>
+
+<div
+  class="nav-overlay"
+  id="navOverlay"
+  aria-hidden="true"
+></div>
+
+<nav
+  class="mobile-nav"
+  id="mobileNav"
+  aria-label="منوی موبایل"
+  aria-hidden="true"
+  inert
+>
+  <div class="mobile-nav__header">
+    <span class="mobile-nav__brand">Brooklyn</span>
+    <span class="mobile-nav__accent" aria-hidden="true"></span>
+  </div>
+
+  <ul class="mobile-nav__list">
+    <li style="--i: 0">
+      <a href="/" class="mobile-nav__link" data-home-link>خانه</a>
+    </li>
+    <li style="--i: 1">
+      <a href="/#about" class="mobile-nav__link" data-nav-link>درباره Brooklyn</a>
+    </li>
+    <li style="--i: 2">
+      <a href="/#product" class="mobile-nav__link" data-nav-link>محصولات</a>
+    </li>
+    <li style="--i: 3">
+      <a href="/faq" class="mobile-nav__link">سؤالات متداول</a>
+    </li>
+    <li style="--i: 4">
+      <a href="/how" class="mobile-nav__link">راهنمای استفاده</a>
+    </li>
+    <li style="--i: 5">
+      <a href="/#footer" class="mobile-nav__link" data-nav-link>تماس با ما</a>
+    </li>
+  </ul>
+
+  <div class="mobile-nav__footer">
+    <a href="/#product" class="mobile-nav__cta" data-nav-link>مشاهده محصول</a>
+  </div>
+</nav>
+
+<style>
+/* ===== Header Base ===== */
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  padding: 18px 0;
+  transition: background 0.3s ease, box-shadow 0.3s ease;
+}
+
+.header-inner {
+  width: 92%;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  min-height: 44px;
+}
+
+/* ===== Home return (visual top-left) ===== */
+.home-return {
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 4px 10px 4px 4px;
+  border-radius: 999px;
+  text-decoration: none;
+  color: #222;
+  font-family: 'Yekan Bakh', 'Yekan-Bakh', sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  background: transparent;
+  transition:
+    background 0.22s ease,
+    color 0.22s ease,
+    transform 0.22s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.22s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.home-return__icon-wrap {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: rgba(244, 196, 48, 0.16);
+  box-shadow: inset 0 0 0 1.5px rgba(244, 196, 48, 0.55);
+  transition:
+    background 0.22s ease,
+    box-shadow 0.22s ease,
+    transform 0.22s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.home-return__icon {
+  display: block;
+  width: 22px;
+  height: 22px;
+  object-fit: contain;
+  border-radius: 50%;
+}
+
+.home-return__label {
+  line-height: 1;
+  letter-spacing: 0.2px;
+}
+
+.home-return:hover,
+.home-return:focus-visible {
+  background: rgba(244, 196, 48, 0.14);
+  color: #a37500;
+  outline: none;
+}
+
+.home-return:hover .home-return__icon-wrap,
+.home-return:focus-visible .home-return__icon-wrap {
+  background: rgba(244, 196, 48, 0.28);
+  box-shadow: inset 0 0 0 1.5px #F4C430;
+  transform: scale(1.05);
+}
+
+.home-return:active {
+  transform: translateY(-50%) scale(0.97);
+}
+
+@media (max-width: 380px) {
+  .home-return__label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+  }
+
+  .home-return {
+    padding: 4px;
+  }
+}
+
+/* ===== Brand ===== */
+.brand-center {
+  text-align: center;
+  z-index: 1;
+}
+
+.brand-title {
+  font-family: 'Yekan Bakh', 'Yekan-Bakh', sans-serif;
+  font-weight: 800;
+  font-size: 28px;
+  color: #000;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  text-decoration: none;
+  display: inline-block;
+  line-height: 1.2;
+  cursor: pointer;
+  transition: color 0.25s ease, opacity 0.25s ease;
+}
+
+.brand-title:hover,
+.brand-title:focus-visible {
+  color: #a37500;
+  outline: none;
+}
+
+/* ===== Desktop nav ===== */
+.desktop-nav {
+  display: none;
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  align-items: center;
+  gap: 4px;
+  flex-wrap: wrap;
+  max-width: calc(50% - 90px);
+}
+
+.desktop-nav__link {
+  font-family: 'Yekan Bakh', 'Yekan-Bakh', sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  color: #333;
+  text-decoration: none;
+  padding: 8px 10px;
+  position: relative;
+  white-space: nowrap;
+  transition: color 0.22s ease;
+}
+
+.desktop-nav__link::after {
+  content: '';
+  position: absolute;
+  right: 10px;
+  left: 10px;
+  bottom: 4px;
+  height: 2px;
+  background: #F4C430;
+  border-radius: 2px;
+  transform: scaleX(0);
+  transform-origin: right center;
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.desktop-nav__link:hover,
+.desktop-nav__link:focus-visible {
+  color: #111;
+  outline: none;
+}
+
+.desktop-nav__link:hover::after,
+.desktop-nav__link:focus-visible::after {
+  transform: scaleX(1);
+}
+
+/* ===== Hamburger ===== */
+.menu-toggle {
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: none;
+  border-radius: 12px;
+  background: transparent;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+  z-index: 1300;
+  -webkit-tap-highlight-color: transparent;
+  transition: background 0.22s ease;
+}
+
+.menu-toggle:hover,
+.menu-toggle:focus-visible {
+  background: rgba(244, 196, 48, 0.18);
+  outline: none;
+}
+
+.menu-toggle__box {
+  position: relative;
+  width: 22px;
+  height: 16px;
+  display: block;
+}
+
+.menu-toggle__bar {
+  position: absolute;
+  right: 0;
+  height: 2px;
+  border-radius: 2px;
+  background: #333;
+  transition:
+    transform 0.32s cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 0.22s ease,
+    width 0.32s cubic-bezier(0.22, 1, 0.36, 1),
+    top 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.menu-toggle__bar:nth-child(1) {
+  top: 0;
+  width: 22px;
+}
+
+.menu-toggle__bar:nth-child(2) {
+  top: 7px;
+  width: 16px;
+}
+
+.menu-toggle__bar:nth-child(3) {
+  top: 14px;
+  width: 20px;
+}
+
+.menu-toggle.is-active .menu-toggle__bar:nth-child(1) {
+  top: 7px;
+  width: 22px;
+  transform: rotate(45deg);
+}
+
+.menu-toggle.is-active .menu-toggle__bar:nth-child(2) {
+  opacity: 0;
+  width: 0;
+  transform: scaleX(0);
+}
+
+.menu-toggle.is-active .menu-toggle__bar:nth-child(3) {
+  top: 7px;
+  width: 22px;
+  transform: rotate(-45deg);
+}
+
+/* ===== Overlay ===== */
+.nav-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1200;
+  background: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition:
+    opacity 0.3s cubic-bezier(0.22, 1, 0.36, 1),
+    visibility 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.nav-overlay.is-open {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+/* ===== Mobile drawer ===== */
+.mobile-nav {
+  position: fixed;
+  top: 0;
+  right: 0;
+  z-index: 1250;
+  width: min(88vw, 340px);
+  height: 100%;
+  height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  background: rgba(255, 255, 255, 0.97);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  box-shadow: -12px 0 40px rgba(0, 0, 0, 0.12);
+  padding:
+    calc(24px + env(safe-area-inset-top, 0px))
+    24px
+    calc(24px + env(safe-area-inset-bottom, 0px));
+  font-family: 'Yekan Bakh', 'Yekan-Bakh', sans-serif;
+  color: #111;
+  transform: translateX(105%);
+  visibility: hidden;
+  transition:
+    transform 0.32s cubic-bezier(0.22, 1, 0.36, 1),
+    visibility 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.mobile-nav.is-open {
+  transform: translateX(0);
+  visibility: visible;
+}
+
+.mobile-nav__header {
+  margin-bottom: 28px;
+  padding-top: 8px;
+}
+
+.mobile-nav__brand {
+  display: block;
+  font-weight: 800;
+  font-size: 22px;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  color: #111;
+}
+
+.mobile-nav__accent {
+  display: block;
+  width: 40px;
+  height: 3px;
+  margin-top: 10px;
+  border-radius: 2px;
+  background: #F4C430;
+}
+
+.mobile-nav__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  flex: 1;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.mobile-nav__list li {
+  opacity: 0;
+  transform: translateX(16px);
+  transition:
+    opacity 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+  transition-delay: 0s;
+}
+
+.mobile-nav.is-open .mobile-nav__list li {
+  opacity: 1;
+  transform: translateX(0);
+  transition-delay: calc(0.06s + var(--i, 0) * 0.05s);
+}
+
+.mobile-nav__link {
+  display: flex;
+  align-items: center;
+  min-height: 52px;
+  padding: 12px 14px 12px 8px;
+  font-size: 17px;
+  font-weight: 700;
+  color: #222;
+  text-decoration: none;
+  border-radius: 12px;
+  position: relative;
+  transition: background 0.22s ease, color 0.22s ease;
+}
+
+.mobile-nav__link::before {
+  content: '';
+  position: absolute;
+  right: 0;
+  top: 50%;
+  width: 3px;
+  height: 0;
+  border-radius: 2px;
+  background: #F4C430;
+  transform: translateY(-50%);
+  transition: height 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.mobile-nav__link:hover,
+.mobile-nav__link:focus-visible {
+  background: rgba(244, 196, 48, 0.12);
+  color: #111;
+  outline: none;
+}
+
+.mobile-nav__link:hover::before,
+.mobile-nav__link:focus-visible::before {
+  height: 22px;
+}
+
+.mobile-nav__footer {
+  margin-top: auto;
+  padding-top: 20px;
+}
+
+.mobile-nav__cta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 52px;
+  padding: 14px 20px;
+  background: #F4C430;
+  color: #111;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 800;
+  text-decoration: none;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(244, 196, 48, 0.35);
+  transition: transform 0.22s ease, box-shadow 0.22s ease, background 0.22s ease;
+}
+
+.mobile-nav__cta:hover,
+.mobile-nav__cta:focus-visible {
+  background: #e6b820;
+  transform: translateY(-1px);
+  box-shadow: 0 12px 28px rgba(244, 196, 48, 0.45);
+  outline: none;
+}
+
+body.nav-open {
+  overflow: hidden;
+}
+
+/* ===== Desktop breakpoint ===== */
+@media (min-width: 900px) {
+  .header {
+    padding: 20px 0 14px;
+  }
+
+  .header-inner {
+    flex-direction: column;
+    gap: 10px;
+    min-height: 0;
+  }
+
+  .home-return {
+    top: 6px;
+    transform: none;
+  }
+
+  .home-return:active {
+    transform: scale(0.97);
+  }
+
+  .desktop-nav {
+    display: flex;
+    position: static;
+    transform: none;
+    max-width: 100%;
+    justify-content: center;
+    order: 2;
+    gap: 2px 6px;
+  }
+
+  .brand-center {
+    order: 1;
+  }
+
+  .menu-toggle {
+    display: none;
+  }
+
+  .nav-overlay,
+  .mobile-nav {
+    display: none !important;
+  }
+
+  .brand-title {
+    font-size: 30px;
+  }
+}
+
+/* ===== Dark mode ===== */
+@media (prefers-color-scheme: dark) {
+  .header {
+    background: rgba(0, 0, 0, 0.85);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+  }
+
+  .home-return {
+    color: #f0f0f0;
+  }
+
+  .home-return:hover,
+  .home-return:focus-visible {
+    background: rgba(244, 196, 48, 0.18);
+    color: #FFD54F;
+  }
+
+  .home-return__icon-wrap {
+    background: rgba(244, 196, 48, 0.2);
+    box-shadow: inset 0 0 0 1.5px rgba(255, 213, 79, 0.65);
+  }
+
+  .brand-title {
+    color: #f5f5f5;
+  }
+
+  .brand-title:hover,
+  .brand-title:focus-visible {
+    color: #F4C430;
+  }
+
+  .desktop-nav__link {
+    color: #ddd;
+  }
+
+  .desktop-nav__link:hover,
+  .desktop-nav__link:focus-visible {
+    color: #fff;
+  }
+
+  .menu-toggle__bar {
+    background: #f5f5f5;
+  }
+
+  .menu-toggle:hover,
+  .menu-toggle:focus-visible {
+    background: rgba(244, 196, 48, 0.22);
+  }
+
+  .mobile-nav {
+    background: rgba(18, 18, 18, 0.97);
+    color: #f5f5f5;
+    box-shadow: -12px 0 40px rgba(0, 0, 0, 0.45);
+  }
+
+  .mobile-nav__brand {
+    color: #f5f5f5;
+  }
+
+  .mobile-nav__link {
+    color: #eee;
+  }
+
+  .mobile-nav__link:hover,
+  .mobile-nav__link:focus-visible {
+    background: rgba(244, 196, 48, 0.16);
+    color: #fff;
+  }
+
+  .mobile-nav__cta {
+    color: #111;
+  }
+}
+
+/* ===== Reduced motion ===== */
+@media (prefers-reduced-motion: reduce) {
+  .menu-toggle__bar,
+  .nav-overlay,
+  .mobile-nav,
+  .mobile-nav__list li,
+  .desktop-nav__link::after,
+  .mobile-nav__link,
+  .mobile-nav__cta,
+  .brand-title,
+  .home-return,
+  .home-return__icon-wrap {
+    transition: none !important;
+  }
+
+  .mobile-nav.is-open .mobile-nav__list li {
+    transition-delay: 0s !important;
+  }
+}
+</style>
 
 
-  <header class="gallery-seo-header" style="max-width:900px;margin:40px auto 10px;padding:0 20px;text-align:center;">
-    <h1 style="font-family:'Yekan Bakh',sans-serif;font-size:28px;font-weight:800;margin-bottom:10px;">نمونه کار رنگ موی حیوانات Brooklyn</h1>
+  <style>
+.crumbs{max-width:900px;margin:12px auto 0;padding:0 20px;font-family:'Yekan Bakh',Tahoma,sans-serif;font-size:13px;line-height:1.6;color:#777}
+.crumbs ol{list-style:none;display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:0}
+.crumbs li{display:flex;align-items:center;gap:6px}
+.crumbs li:not(:last-child)::after{content:"‹";color:#bbb}
+.crumbs a{color:#a37500;text-decoration:none}
+.crumbs [aria-current="page"]{color:#555}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "خانه",
+      "item": "https://www.brooklynpetcolor.ir/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "نمونه کارها",
+      "item": "https://www.brooklynpetcolor.ir/view"
+    }
+  ]
+}
+</script>
+<nav class="crumbs" aria-label="مسیر راهنما"><ol><li><a href="https://www.brooklynpetcolor.ir/">خانه</a></li><li aria-current="page">نمونه کارها</li></ol></nav>
+<header class="gallery-seo-header" style="max-width:900px;margin:40px auto 10px;padding:0 20px;text-align:center;">
+    <h1 style="font-family:'Yekan Bakh',sans-serif;font-size:28px;font-weight:800;margin-bottom:10px;">نمونه کار رنگ موی سگ و گربه بروکلین</h1>
     <p style="font-family:'Yekan Bakh',sans-serif;line-height:1.8;color:#444;">گالری واقعی رنگ‌آمیزی سگ و گربه با رنگ گیاهی و ایمن Brooklyn — از آبی و صورتی تا بنفش و ترکیب‌های چندرنگ.</p>
   </header>
   <script type="application/ld+json">
@@ -228,17 +931,25 @@
     "isPartOf": { "@type": "WebSite", "url": "https://www.brooklynpetcolor.ir/" }
   }
   </script>
+
+  <section class="gallery-guide" style="max-width:900px;margin:0 auto 24px;padding:0 20px;font-family:'Yekan Bakh',Tahoma,sans-serif;line-height:1.9;color:#333;text-align:justify;">
+    <h2 style="font-size:22px;margin:18px 0 10px;text-align:center;">چطور نمونه کار رنگ موی بروکلین را بخوانیم</h2>
+    <p>هر فریم را با سه سؤال ببینید: پایه مو روشن است یا تیره، رنگ یکی از چهار رنگ اصلی است یا ترکیب، و کار روی سگ است یا گربه. اگر پایه تیره است و عکس روشن، آن عکس الگوی حیوان شما نیست. اگر گربه است، علاوه بر رنگ، به خشک بودن مو بعد از آبکشی فکر کنید چون لیس زدن سطح خیس هم رنگ را جابه‌جا می‌کند و هم حیوان را در معرض مانده خیس می‌گذارد.</p>
+    <p>این گالری جایگزین آموزش نیست. شستشوی بدون نرم‌کننده، خشک کردن کامل، دستکش، حدود ۳۰ دقیقه جذب و آبکشی تا آب شفاف شود همان مسیری است که این عکس‌ها از آن آمده‌اند. قیمت و موجودی را جدا از عکس، در صفحه خرید چک کنید تا عدد قدیمی جای قیمت روز را نگیرد.</p>
+    <p>این گالری نتیجه رنگ موی سگ و گربه بروکلین است؛ یعنی رنگ مخصوص حیوان Brooklyn Pet Dye، نه جوهر تتو و نه رنگ موی انسان. عکس‌ها را با همین انتظار ببینید: صورتی، آبی، بنفش، سرخابی و ترکیب چندرنگ وقتی واضح‌اند که زمینه مو سفید، کرم یا خاکستری روشن باشد. محصول مو را دکلره نمی‌کند، پس روی پوشش مشکی همان جلوه گالری تکرار نمی‌شود.</p>
+    <p>قبل از مقایسه عکس با حیوان خودتان، نوع پوشش را جدا کنید. موی بلند و تمیز رنگ را یکدست‌تر نشان می‌دهد. موی کوتاه یا زبر زودتر کم‌رنگ می‌شود. ماندگاری معمول این رنگ نیمه‌دائمی حدود ۶ تا ۱۲ شستشو است و به تعداد حمام بستگی دارد. اگر پوست زخم دارد یا حیوان خیلی جوان است، اول <a href="/pet-hair-dye-safe">راهنمای ایمنی</a> را بخوانید و تست کوتاه حساسیت را حذف نکنید.</p>
+    <p>زیر هر عکس توضیح کوتاهی هست که بگوید آن فریم چه چیزی را ثابت می‌کند: بسته محصول، رنگ فانتزی، کار چندرنگ، یا نمونه گربه. برای اجرای همین نتیجه‌ها مراحل شستشو، خشک کردن کامل، حدود ۳۰ دقیقه جذب و آبکشی در <a href="/how">آموزش گام‌به‌گام</a> است. خرید و قیمت روز ۱٬۶۵۰٬۰۰۰ تومان در <a href="/">صفحه اصلی</a> است. جزئیات مخصوص گونه را در <a href="/dog-hair-dye">رنگ موی سگ</a> و <a href="/cat-hair-dye">رنگ موی گربه</a> ببینید و اگر پرسشی ماند در <a href="/faq">سؤالات متداول</a> دنبال همان جواب روی سایت بگردید.</p>
+  </section>
   <!-- گالری -->
   <div class="gallery">
     <!-- پست نمونه -->
     <div class="post">
       <div class="post-header">
-        <img src="BrooklynIcon.png" alt="آواتار برند" class="avatar">
+        <img src="brooklyn-icon.webp" alt="آواتار برند" class="avatar" width="36" height="36" loading="lazy" decoding="async">
         <span class="brand-name">Brooklyn</span>
       </div>
-      <img src="11717.jpg" alt="بسته و نمونه رنگ موی حیوانات Brooklyn" loading="lazy" class="post-image">
-      <p class="post-caption">
-      </p>
+      <img src="11717.webp" alt="بسته و نمونه رنگ موی حیوانات Brooklyn" class="post-image" width="474" height="492" loading="lazy" decoding="async">
+      <p class="post-caption">بسته رنگ موی حیوانات بروکلین کنار نمونه نتیجه. هر تیوب ۸۰ گرم است و رنگ‌های صورتی، آبی، بنفش و سرخابی از همین خط محصول هستند، نه رنگ انسانی.</p>
       <div class="post-share">
       </div>
     </div>
@@ -249,12 +960,11 @@
     <!-- پست نمونه -->
     <div class="post">
       <div class="post-header">
-        <img src="BrooklynIcon.png" alt="آواتار برند" class="avatar">
+        <img src="brooklyn-icon.webp" alt="آواتار برند" class="avatar" width="36" height="36" loading="lazy" decoding="async">
         <span class="brand-name">Brooklyn</span>
       </div>
-      <img src="unnamed (5).jpeg" alt="سگ با رنگ موی فانتزی Brooklyn" loading="lazy" class="post-image">
-      <p class="post-caption">
-      </p>
+      <img src="unnamed-5.webp" alt="سگ با رنگ موی فانتزی Brooklyn" class="post-image" width="824" height="1024" loading="lazy" decoding="async">
+      <p class="post-caption">سگ با رنگ فانتزی روی زمینه‌ای که پیگمنت را نشان می‌دهد. این جلوه وقتی واقعی است که مو روشن باشد و قبل از رنگ کاملاً خشک شده باشد.</p>
       <div class="post-share">
       </div>
     </div>
@@ -265,12 +975,11 @@
     <!-- پست نمونه -->
     <div class="post">
       <div class="post-header">
-        <img src="BrooklynIcon.png" alt="آواتار برند" class="avatar">
+        <img src="brooklyn-icon.webp" alt="آواتار برند" class="avatar" width="36" height="36" loading="lazy" decoding="async">
         <span class="brand-name">Brooklyn</span>
       </div>
-      <img src="Multi3del.png" alt="رنگ‌آمیزی چندرنگ موی حیوان با Brooklyn" loading="lazy" class="post-image">
-      <p class="post-caption">
-      </p>
+      <img src="Multi3del.webp" alt="رنگ‌آمیزی چندرنگ موی حیوان با Brooklyn" class="post-image" width="766" height="521" loading="lazy" decoding="async">
+      <p class="post-caption">ترکیب چند رنگ روی یک حیوان. برای مرز تمیز، هر بخش را جدا رنگ کنید و فقط محل اتصال را محو کنید؛ آموزش ترکیب در سؤالات متداول هم آمده است.</p>
       <div class="post-share">
       </div>
     </div>
@@ -281,12 +990,11 @@
     <!-- پست نمونه -->
     <div class="post">
       <div class="post-header">
-        <img src="BrooklynIcon.png" alt="آواتار برند" class="avatar">
+        <img src="brooklyn-icon.webp" alt="آواتار برند" class="avatar" width="36" height="36" loading="lazy" decoding="async">
         <span class="brand-name">Brooklyn</span>
       </div>
-      <img src="unnamed (4).jpeg" alt="نمونه کار رنگ موی سگ Brooklyn" loading="lazy" class="post-image">
-      <p class="post-caption">
-      </p>
+      <img src="unnamed-4.webp" alt="نمونه کار رنگ موی سگ Brooklyn" class="post-image" width="800" height="1024" loading="lazy" decoding="async">
+      <p class="post-caption">نمونه کار رنگ موی سگ بروکلین بعد از جذب و آبکشی. شدت رنگ به زمان ماندن روی مو و روشنی پایه بستگی دارد، نه به اکسیدان.</p>
       <div class="post-share">
       </div>
     </div>
@@ -298,12 +1006,11 @@
     <!-- پست نمونه -->
     <div class="post">
       <div class="post-header">
-        <img src="BrooklynIcon.png" alt="آواتار برند" class="avatar">
+        <img src="brooklyn-icon.webp" alt="آواتار برند" class="avatar" width="36" height="36" loading="lazy" decoding="async">
         <span class="brand-name">Brooklyn</span>
       </div>
-      <img src="unnamed (3).jpeg" alt="حیوان خانگی با رنگ موی روشن Brooklyn" loading="lazy" class="post-image">
-      <p class="post-caption">
-      </p>
+      <img src="unnamed-3.webp" alt="حیوان خانگی با رنگ موی روشن Brooklyn" class="post-image" width="1024" height="764" loading="lazy" decoding="async">
+      <p class="post-caption">پوشش روشن بعد از رنگ. سفید، کرم و خاکستری روشن بهترین بستر برای دیدن آبی، صورتی و بنفش هستند.</p>
       <div class="post-share">
       </div>
     </div>
@@ -313,12 +1020,11 @@
     <!-- پست نمونه -->
     <div class="post">
       <div class="post-header">
-        <img src="BrooklynIcon.png" alt="آواتار برند" class="avatar">
+        <img src="brooklyn-icon.webp" alt="آواتار برند" class="avatar" width="36" height="36" loading="lazy" decoding="async">
         <span class="brand-name">Brooklyn</span>
       </div>
-      <img src="Purple.png" alt="رنگ موی بنفش حیوانات Brooklyn" loading="lazy" class="post-image">
-      <p class="post-caption">
-      </p>
+      <img src="Purple.webp" alt="رنگ موی بنفش حیوانات Brooklyn" class="post-image" width="896" height="896" loading="lazy" decoding="async">
+      <p class="post-caption">رنگ بنفش مخصوص حیوان. اگر پایه مو مشکی باشد این بنفش دیده نمی‌شود، چون بروکلین مو را روشن نمی‌کند.</p>
       <div class="post-share">
       </div>
     </div>
@@ -329,12 +1035,11 @@
     <!-- پست نمونه -->
     <div class="post">
       <div class="post-header">
-        <img src="BrooklynIcon.png" alt="آواتار برند" class="avatar">
+        <img src="brooklyn-icon.webp" alt="آواتار برند" class="avatar" width="36" height="36" loading="lazy" decoding="async">
         <span class="brand-name">Brooklyn</span>
       </div>
-      <img src="unnamed (2).jpeg" alt="نتیجه رنگ‌آمیزی حرفه‌ای Brooklyn" loading="lazy" class="post-image">
-      <p class="post-caption">
-      </p>
+      <img src="unnamed-2.webp" alt="نتیجه رنگ‌آمیزی حرفه‌ای Brooklyn" class="post-image" width="590" height="840" loading="lazy" decoding="async">
+      <p class="post-caption">نتیجه رنگ‌آمیزی وقتی مو تمیز، بدون نرم‌کننده قبلی و کاملاً خشک وارد رنگ شده باشد. چربی مو جلوی نشست پیگمنت را می‌گیرد.</p>
       <div class="post-share">
       </div>
     </div>
@@ -346,12 +1051,11 @@
     <!-- پست نمونه -->
     <div class="post">
       <div class="post-header">
-        <img src="BrooklynIcon.png" alt="آواتار برند" class="avatar">
+        <img src="brooklyn-icon.webp" alt="آواتار برند" class="avatar" width="36" height="36" loading="lazy" decoding="async">
         <span class="brand-name">Brooklyn</span>
       </div>
-      <img src="unnamed.jpeg" alt="نمونه رنگ موی فانتزی حیوانات" loading="lazy" class="post-image">
-      <p class="post-caption">
-      </p>
+      <img src="unnamed.webp" alt="نمونه رنگ موی فانتزی حیوانات" class="post-image" width="1024" height="558" loading="lazy" decoding="async">
+      <p class="post-caption">نمونه فانتزی روی پوشش مناسب. ماندگاری معمول ۶ تا ۱۲ شستشو است و با حمام داغ یا کلر زودتر محو می‌شود.</p>
       <div class="post-share">
       </div>
     </div>
@@ -361,12 +1065,11 @@
     <!-- پست نمونه -->
     <div class="post">
       <div class="post-header">
-        <img src="BrooklynIcon.png" alt="آواتار برند" class="avatar">
+        <img src="brooklyn-icon.webp" alt="آواتار برند" class="avatar" width="36" height="36" loading="lazy" decoding="async">
         <span class="brand-name">Brooklyn</span>
       </div>
-      <img src="Blue4.png" alt="رنگ موی آبی سگ با Brooklyn" loading="lazy" class="post-image">
-      <p class="post-caption">
-      </p>
+      <img src="Blue4.webp" alt="رنگ موی آبی سگ با Brooklyn" class="post-image" width="1024" height="1024" loading="lazy" decoding="async">
+      <p class="post-caption">آبی روی سگ. آبکشی تا شفاف شدن آب و خشک کردن با حرارت کم، همان چیزی است که این آبی را بعد از کار ثابت نشان می‌دهد.</p>
       <div class="post-share">
       </div>
     </div>
@@ -376,12 +1079,11 @@
     <!-- پست نمونه -->
     <div class="post">
       <div class="post-header">
-        <img src="BrooklynIcon.png" alt="آواتار برند" class="avatar">
+        <img src="brooklyn-icon.webp" alt="آواتار برند" class="avatar" width="36" height="36" loading="lazy" decoding="async">
         <span class="brand-name">Brooklyn</span>
       </div>
-      <img src="Cat1.png" alt="رنگ موی گربه با Brooklyn" loading="lazy" class="post-image">
-      <p class="post-caption">
-      </p>
+      <img src="Cat1.webp" alt="رنگ موی گربه با Brooklyn" class="post-image" width="896" height="896" loading="lazy" decoding="async">
+      <p class="post-caption">رنگ موی گربه. چون گربه خود را لیس می‌زند، آبکشی کامل و خشک شدن مو قبل از نظافت مهم‌تر از سگ است. جزئیات در صفحه رنگ موی گربه است.</p>
       <div class="post-share">
       </div>
     </div>
@@ -391,12 +1093,11 @@
     <!-- پست نمونه -->
     <div class="post">
       <div class="post-header">
-        <img src="BrooklynIcon.png" alt="آواتار برند" class="avatar">
+        <img src="brooklyn-icon.webp" alt="آواتار برند" class="avatar" width="36" height="36" loading="lazy" decoding="async">
         <span class="brand-name">Brooklyn</span>
       </div>
-      <img src="unnamed (9).jpeg" alt="نمونه کار گرومینگ رنگ حیوانات" loading="lazy" class="post-image">
-      <p class="post-caption">
-      </p>
+      <img src="unnamed-9.webp" alt="نمونه کار گرومینگ رنگ حیوانات" class="post-image" width="1024" height="534" loading="lazy" decoding="async">
+      <p class="post-caption">نمونه گرومینگ. محیط آرام و جلسه متناسب با تحمل حیوان بخشی از نتیجه است، نه فقط خود رنگ.</p>
       <div class="post-share">
       </div>
     </div>
@@ -406,12 +1107,11 @@
     <!-- پست نمونه -->
     <div class="post">
       <div class="post-header">
-        <img src="BrooklynIcon.png" alt="آواتار برند" class="avatar">
+        <img src="brooklyn-icon.webp" alt="آواتار برند" class="avatar" width="36" height="36" loading="lazy" decoding="async">
         <span class="brand-name">Brooklyn</span>
       </div>
-      <img src="DarkPink2.png" alt="رنگ موی صورتی تیره حیوانات Brooklyn" loading="lazy" class="post-image">
-      <p class="post-caption">
-      </p>
+      <img src="DarkPink2.webp" alt="رنگ موی صورتی تیره حیوانات Brooklyn" class="post-image" width="864" height="864" loading="lazy" decoding="async">
+      <p class="post-caption">صورتی تیره یا سرخابی روی زمینه روشن. سرخابی یکی از چهار رنگ اصلی موجود در فروشگاه است و با بقیه قابل ترکیب است.</p>
       <div class="post-share">
       </div>
     </div>
@@ -421,12 +1121,11 @@
     <!-- پست نمونه -->
     <div class="post">
       <div class="post-header">
-        <img src="BrooklynIcon.png" alt="آواتار برند" class="avatar">
+        <img src="brooklyn-icon.webp" alt="آواتار برند" class="avatar" width="36" height="36" loading="lazy" decoding="async">
         <span class="brand-name">Brooklyn</span>
       </div>
-      <img src="unnamed (8).jpeg" alt="سگ رنگ‌شده با پیگمنت Brooklyn" loading="lazy" class="post-image">
-      <p class="post-caption">
-      </p>
+      <img src="unnamed-8.webp" alt="سگ رنگ‌شده با پیگمنت Brooklyn" class="post-image" width="1024" height="564" loading="lazy" decoding="async">
+      <p class="post-caption">سگ بعد از پیگمنت سطحی بروکلین. رنگ روی ساقه مو می‌نشیند؛ انتظار روشن شدن موی تیره با این محصول واقع‌بینانه نیست.</p>
       <div class="post-share">
       </div>
     </div>
@@ -435,12 +1134,11 @@
     <!-- پست نمونه -->
     <div class="post">
       <div class="post-header">
-        <img src="BrooklynIcon.png" alt="آواتار برند" class="avatar">
+        <img src="brooklyn-icon.webp" alt="آواتار برند" class="avatar" width="36" height="36" loading="lazy" decoding="async">
         <span class="brand-name">Brooklyn</span>
       </div>
-      <img src="Multi3del.png" alt="رنگ‌آمیزی چندرنگ موی حیوان با Brooklyn" loading="lazy" class="post-image">
-      <p class="post-caption">
-      </p>
+      <img src="Multi3del.webp" alt="رنگ‌آمیزی چندرنگ موی حیوان با Brooklyn" class="post-image" width="766" height="521" loading="lazy" decoding="async">
+      <p class="post-caption">ترکیب چند رنگ روی یک حیوان. برای مرز تمیز، هر بخش را جدا رنگ کنید و فقط محل اتصال را محو کنید؛ آموزش ترکیب در سؤالات متداول هم آمده است.</p>
       <div class="post-share">
       </div>
     </div>
@@ -451,12 +1149,11 @@
     <!-- پست نمونه -->
     <div class="post">
       <div class="post-header">
-        <img src="BrooklynIcon.png" alt="آواتار برند" class="avatar">
+        <img src="brooklyn-icon.webp" alt="آواتار برند" class="avatar" width="36" height="36" loading="lazy" decoding="async">
         <span class="brand-name">Brooklyn</span>
       </div>
-      <img src="unnamed (7).jpeg" alt="نمونه رنگ‌آمیزی خلاقانه حیوان خانگی" loading="lazy" class="post-image">
-      <p class="post-caption">
-      </p>
+      <img src="unnamed-7.webp" alt="نمونه رنگ‌آمیزی خلاقانه حیوان خانگی" class="post-image" width="904" height="1024" loading="lazy" decoding="async">
+      <p class="post-caption">کار خلاقانه روی بخشی از پوشش. برای حیوان پرتحرک، رنگ کردن دم یا یک ناحیه کوچک عملی‌تر از رنگ کل بدن است.</p>
       <div class="post-share">
       </div>
     </div>
@@ -466,12 +1163,11 @@
     <!-- پست نمونه -->
     <div class="post">
       <div class="post-header">
-        <img src="BrooklynIcon.png" alt="آواتار برند" class="avatar">
+        <img src="brooklyn-icon.webp" alt="آواتار برند" class="avatar" width="36" height="36" loading="lazy" decoding="async">
         <span class="brand-name">Brooklyn</span>
       </div>
-      <img src="unnamed (6).jpeg" alt="نتیجه نهایی رنگ موی حیوانات Brooklyn" loading="lazy" class="post-image">
-      <p class="post-caption">
-      </p>
+      <img src="unnamed-6.webp" alt="نتیجه نهایی رنگ موی حیوانات Brooklyn" class="post-image" width="796" height="1024" loading="lazy" decoding="async">
+      <p class="post-caption">نتیجه نهایی بعد از خشک شدن. تا مو کاملاً خشک نشده، تماس با پارچه روشن را محدود کنید تا رنگ خیس منتقل نشود.</p>
       <div class="post-share">
       </div>
     </div>
@@ -482,12 +1178,11 @@
     <!-- پست نمونه -->
     <div class="post">
       <div class="post-header">
-        <img src="BrooklynIcon.png" alt="آواتار برند" class="avatar">
+        <img src="brooklyn-icon.webp" alt="آواتار برند" class="avatar" width="36" height="36" loading="lazy" decoding="async">
         <span class="brand-name">Brooklyn</span>
       </div>
-      <img src="Multi5.png" alt="ترکیب چند رنگ موی حیوان Brooklyn" loading="lazy" class="post-image">
-      <p class="post-caption">
-      </p>
+      <img src="Multi5.webp" alt="ترکیب چند رنگ موی حیوان Brooklyn" class="post-image" width="864" height="864" loading="lazy" decoding="async">
+      <p class="post-caption">چند رنگ در یک کار. فویل یا پلاستیک بین بخش‌ها جلوی قاطی شدن ناخواسته آبی و صورتی را می‌گیرد.</p>
       <div class="post-share">
       </div>
     </div>
@@ -499,12 +1194,11 @@
     <!-- پست نمونه -->
     <div class="post">
       <div class="post-header">
-        <img src="BrooklynIcon.png" alt="آواتار برند" class="avatar">
+        <img src="brooklyn-icon.webp" alt="آواتار برند" class="avatar" width="36" height="36" loading="lazy" decoding="async">
         <span class="brand-name">Brooklyn</span>
       </div>
-      <img src="Pink1.png" alt="رنگ موی صورتی حیوانات Brooklyn" loading="lazy" class="post-image">
-      <p class="post-caption">
-      </p>
+      <img src="Pink1.webp" alt="رنگ موی صورتی حیوانات Brooklyn" class="post-image" width="1024" height="1024" loading="lazy" decoding="async">
+      <p class="post-caption">صورتی روی پوشش روشن. اگر حیوان شما گربه است، همین صورتی را با احتیاط لیس زدن و تست حساسیت در صفحه ایمنی بسنجید.</p>
       <div class="post-share">
       </div>
     </div>
@@ -538,7 +1232,6 @@
   </script>
 
 
-  <script src="header-nav.js"></script>
-  <script src="load-header.js"></script>
+  <script src="header-nav.js" defer></script>
 </body>
 </html>
