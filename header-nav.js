@@ -284,6 +284,22 @@
     init();
   }
 
+  function rewriteHashLinks() {
+    if (isHomePage()) return;
+    var links = document.querySelectorAll('[data-nav-link]');
+    for (var i = 0; i < links.length; i++) {
+      var href = links[i].getAttribute('href') || '';
+      if (href.charAt(0) === '#') {
+        links[i].setAttribute('href', 'index.html' + href);
+      }
+    }
+  }
+
+  function boot() {
+    rewriteHashLinks();
+    init();
+  }
+
   window.BrooklynNav = {
     init: init,
     reinit: reinit,
@@ -292,4 +308,10 @@
     toggle: toggle,
     isHomePage: isHomePage
   };
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', boot);
+  } else {
+    boot();
+  }
 })();

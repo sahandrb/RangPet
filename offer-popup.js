@@ -161,7 +161,7 @@
         '<h2 class="brooklyn-offer-title" id="brooklyn-offer-title">تخفیف ویژه Brooklyn</h2>' +
         '<p class="brooklyn-offer-subtitle">فرصت محدود — رنگ پت با ۱۵٪ تخفیف، فقط تا پایان مهلت</p>' +
         '<div class="brooklyn-offer-body">' +
-          '<img class="brooklyn-offer-image" src="productnum1.png" width="104" height="104" alt="رنگ موی حیوانات Brooklyn">' +
+          '<img src="productnum1.webp" alt="رنگ موی حیوانات Brooklyn" class="brooklyn-offer-image" width="104" height="104" loading="lazy" decoding="async">' +
           '<div class="brooklyn-offer-prices">' +
             '<div class="brooklyn-offer-old">۱٬۹۵۰٬۰۰۰ تومان</div>' +
             '<div class="brooklyn-offer-new">۱٬۶۵۰٬۰۰۰ <span>تومان</span></div>' +
@@ -272,4 +272,10 @@
   }
 
   window.BrooklynOffer = { init: init };
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', init);
+  } else {
+    init();
+  }
 })();
